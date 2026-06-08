@@ -3,7 +3,7 @@ module github.com/gigmcp/toolpack
 go 1.26.2
 
 require (
-	github.com/gigmcp/registry/schema v0.0.0
+	github.com/gigmcp/registry/schema v0.1.0
 	github.com/modelcontextprotocol/go-sdk v1.6.1
 )
 
@@ -17,6 +17,3 @@ require (
 	golang.org/x/sys v0.41.0 // indirect
 	sigs.k8s.io/yaml v1.6.0 // indirect
 )
-
-// Drop once the registry's toolspec schema changes are pushed to main.
-replace github.com/gigmcp/registry/schema => ../gigmcp-registry/schema
